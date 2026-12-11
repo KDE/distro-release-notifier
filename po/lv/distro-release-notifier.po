@@ -41,16 +41,16 @@ msgid_plural ""
 "please upgrade when possible."
 msgstr[0] ""
 "\n"
-"Pēc %1 dienas jūsu ierīce beigs saņemt atjauninājumus un drošības "
-"uzlabojumus — uzlabojiet operētājsistēmu, kad iespējams."
+"Pēc %1 dienas jūsu ierīce beigs saņemt atjauninājumus un drošības labojumus "
+"— uzlabojiet operētājsistēmu, kad iespējams."
 msgstr[1] ""
 "\n"
-"Pēc %1 dienām jūsu ierīce beigs saņemt atjauninājumus un drošības "
-"uzlabojumus — uzlabojiet operētājsistēmu, kad iespējams."
+"Pēc %1 dienām jūsu ierīce beigs saņemt atjauninājumus un drošības labojumus "
+"— uzlabojiet operētājsistēmu, kad iespējams."
 msgstr[2] ""
 "\n"
-"Pēc %1 dienām jūsu ierīce beigs saņemt atjauninājumus un drošības "
-"uzlabojumus — uzlabojiet operētājsistēmu, kad iespējams."
+"Pēc %1 dienām jūsu ierīce beigs saņemt atjauninājumus un drošības labojumus "
+"— uzlabojiet operētājsistēmu, kad iespējams."
 
 #: src/notifier.cpp:30
 #, kde-format
@@ -60,8 +60,8 @@ msgid ""
 "upgrade now."
 msgstr ""
 "\n"
-"Jūsu ierīce vairs nesaņem atjauninājumus un drošības uzlabojumus — lūdzam to "
-"uzlabot uz jaunāku versiju"
+"Jūsu ierīce vairs nesaņem atjauninājumus un drošības labojumus — lūdzam to "
+"uzlabot uz jaunāku versiju."
 
 #: src/notifier.cpp:49
 #, kde-format
